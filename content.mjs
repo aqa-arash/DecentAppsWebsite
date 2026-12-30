@@ -79,6 +79,7 @@ export const apps = [
     spots: [
       ['room-planner-doors', 'A floor plan with all doors swung open', 'Will the door still open?', 'Swing open the room door and the wardrobe, unfold the sofa bed, and see whether anything is in the way. The planner points out what overlaps.'],
       ['room-planner-add', 'The list of furniture to add', 'Your furniture, your sizes', 'Pick from beds, sofas, desks, kitchen units and more, then type in the real measurements. Or create your own piece from scratch.'],
+      ['room-planner-dark', 'The floor plan in dark mode', 'Light or dark', 'The planner follows your phone, so planning the bedroom at midnight doesn’t light up the whole bedroom.'],
     ],
     more: [
       ['Room', ['Walls of any length', 'Doors and windows', 'Radiators and columns', 'Measure any distance']],

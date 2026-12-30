@@ -4,8 +4,8 @@
 /* Each app's own colour: field, text on it, softer field for screenshots */
 .pdf{--f:#0b7a6f;--on:#fff;--tint:light-dark(#d5ebe7,#12403b)}
 .weather{--f:#2b74c4;--on:#fff;--tint:light-dark(#d6e6f8,#173a62)}
-.cards{--f:#d4eadd;--on:#0c3f33;--tint:light-dark(#d4eadd,#17483b)}
-.room-planner{--f:#e6bb82;--on:#33200d;--tint:light-dark(#f5e4cc,#4d3a22)}
+.cards{--f:#a8375f;--on:#fff;--tint:light-dark(#f4dbe4,#4a2131)}
+.room-planner{--f:#4c7430;--on:#fff;--tint:light-dark(#dfead6,#2b3f1d)}
 .office{--f:#6a4c93;--on:#fff;--tint:light-dark(#e6ddf1,#3a2a52)}
 .segue{--f:#14141b;--on:#fff;--tint:light-dark(#ffd9cf,#33211f)}
 .home{--f:#0c3f33;--on:#fff}
