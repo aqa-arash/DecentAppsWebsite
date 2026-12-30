@@ -46,15 +46,15 @@ const why = () => `<section class="band why" id="why">
 </div>
 <div class="reach">
 <h3>Missing something? Found a bug?</h3>
-<p>Feel free to reach out. That’s how the apps get better.</p>
+<p>Reach out. I’m happy to fix it, improve the app, or make a new one.</p>
 <a class="button" href="mailto:${site.email}">Reach out</a>
 <p class="small">${site.email}</p>
 </div>
 </section>`;
 
 const donate = () => `<section class="band donate" id="donate">
-<div><h2>Like what you got?</h2>
-<p>You never have to pay. If an app saved you some money or trouble and you’d like to give something back, you can.</p></div>
+<div><h2>Free, and staying free</h2>
+<p>Donations are welcome, but not needed.</p></div>
 <a class="button" href="${site.donate}">Donate with PayPal</a>
 </section>`;
 
