@@ -9,7 +9,7 @@ All texts and links are in `content.mjs`, the look is in `assets/style.css`. Aft
     node build.mjs
 
 - **App is in the store:** put its Google Play address into `store`. The button appears by itself.
-- **Contact and PayPal address:** at the top of `content.mjs`.
+- **E-mail and PayPal address:** at the top of `content.mjs`.
 
 ## Publish
 

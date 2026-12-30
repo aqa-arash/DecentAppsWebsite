@@ -31,7 +31,7 @@ const page = ({ title, description, path, image, theme, body }) => {
 <body class="${theme}">
 <a class="skip" href="#main">Skip to content</a>
 ${body(up)}
-<footer class="band"><a href="${up || './'}">Decent apps</a><a href="${site.contact}">Reach out</a><a href="${site.donate}">Donate</a></footer>
+<footer class="band"><a href="${up || './'}">Decent apps</a><a href="mailto:${site.email}">Reach out</a><a href="${site.donate}">Donate</a></footer>
 </body>
 </html>
 `;
@@ -47,7 +47,8 @@ const why = () => `<section class="band why" id="why">
 <div class="reach">
 <h3>Missing something? Found a bug?</h3>
 <p>Feel free to reach out. That’s how the apps get better.</p>
-<a class="button" href="${site.contact}">Reach out</a>
+<a class="button" href="mailto:${site.email}">Reach out</a>
+<p class="small">${site.email}</p>
 </div>
 </section>`;
 

@@ -3,8 +3,7 @@
 export const site = {
   url: 'https://aqa-arash.github.io/DecentAppsWebsite/',
   donate: 'https://www.paypal.com/qrcodes/p2pqrc/2KUG8VN63RRNS',
-  // Where "Reach out" goes. An e-mail address works too: 'mailto:name@example.com'
-  contact: 'https://github.com/aqa-arash/DecentAppsWebsite/issues/new',
+  email: 'moradian.arash2@gmail.com', // where "Reach out" goes
 };
 
 // store: the Google Play address, once there is one. Empty shows "Coming to Google Play".
