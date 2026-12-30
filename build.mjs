@@ -142,4 +142,9 @@ for (const a of apps) {
   mkdirSync(a.id, { recursive: true });
   writeFileSync(`${a.id}/index.html`, appPage(a));
 }
+// GitHub Pages shows this for any address that doesn't exist, at any depth, so its links start from the site root.
+writeFileSync('404.html', page({
+  title: 'Page not found', path: '', image: 'icon-pdf', theme: 'home', description: 'This page does not exist.',
+  body: () => `<header class="band top"><h1>Nothing here.</h1><p><a href="${new URL(site.url).pathname}">See the apps</a></p></header>`,
+}).replace(/(href|src)="(?=assets\/|\.\/)(\.\/)?/g, `$1="${new URL(site.url).pathname}`).replace(/<a class="skip"[^\n]*\n|<link rel="canonical"[^\n]*\n/g, ''));
 console.log(`Wrote index.html and ${apps.length} app pages`);
