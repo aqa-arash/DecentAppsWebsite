@@ -109,7 +109,8 @@ export const apps = [
     note: 'Complex files from other programs can look slightly different, and two people can’t edit at the same time.',
   },
   {
-    id: 'segue', name: 'Segue', short: 'A music player that mixes like a DJ',
+    // solo: not one of the Decent family, shown separately
+    id: 'segue', solo: true, name: 'Segue', short: 'A music player that mixes like a DJ',
     title: 'Songs end. The music doesn’t.',
     intro: 'Segue is a music player that mixes like a DJ. Pick a mood, press play, and the songs on your phone blend into each other on the beat.',
     store: '', needs: 'Android 7 or later',

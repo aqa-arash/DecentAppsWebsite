@@ -1,6 +1,6 @@
 # Decent apps website
 
-The website for Decent PDF, Decent Weather, Decent Cards, Decent Room Planner, Decent Office and Segue. Plain HTML, no trackers, nothing loaded from other servers.
+The website for the Decent apps (PDF, Weather, Cards, Room Planner, Office), with a separate page for Segue. Plain HTML, no trackers, nothing loaded from other servers.
 
 ## Change something
 
